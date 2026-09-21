@@ -1,4 +1,4 @@
-# CodeAlpha Basic Network Sniffer
+# CodeAlpha Basic Network Sniffer 
 
 A basic network packet sniffer developed in Python using Scapy. The project captures network packets from the active network interface and displays useful packet information such as MAC addresses, IP addresses, protocols, ports, DNS information, TCP flags, packet length, and available raw payload data.
 
